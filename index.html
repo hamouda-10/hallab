@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عبد الرحمن الحلاب ١٨٨١ | من طرابلس</title>
+<meta name="description" content="قلّب ألبوم حلويات الحلاب اللبنانية، وشكّل هديّتك من علب البقلاوة والمعمول والبيتي فور.">
+<link rel="icon" href="hallab1.webp"><link rel="preload" as="font" type="font/woff2" href="head.woff2" crossorigin>
+<link rel="preload" as="image" href="hallabbg3.webp">
+<link rel="stylesheet" href="style.css"><script defer src="gsap.min.js"></script><script defer src="palace.js"></script>
+</head><body>
+<header><nav><a href="#album">دفتر الحلويات</a><a href="#story">حكايتنا</a></nav>
+<a href="#top"><img class="mark" src="hallab1.webp" alt="عبد الرحمن الحلاب 1881"></a>
+<a id="basket" href="#gift"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8H21V12H3ZM5 12V21H19V12M12 8V21M12 8C-1 8 7-5 12 8C17-5 25 8 12 8Z"/></svg> هديّتي <span>0</span></a></header>
+<main id="top">
+<section class="opening">
+<div class="hall">
+<div class="wall"></div><div class="nuts"></div>
+<div class="copy">
+<h1>بقلاوة طرابلس</h1>
+<p>رقائق بالسّمن، وفستق بين الطيّات.<br>من بيت الحلّاب في لبنان منذ ١٨٨١.</p>
+<a class="cta" href="#tasting">دوّر الصينيّة</a>
+</div>
+<div class="platter">
+<svg viewBox="-250 -250 500 500" class="edge" fill="none" stroke="currentColor" stroke-width=".7" aria-hidden="true">
+<circle r="248"/><circle r="243"/><circle r="229"/><g id="bespoke"></g>
+</svg>
+<div class="tastingTray"><div id="treats"></div><div class="dessert"></div></div><div class="plate"><img src="hallabbg3.webp" alt="صينية بقلاوة من الحلاب"></div>
+</div>
+<div class="reveal">
+<div class="chef">من صينيّة الحلّاب</div>
+<div class="current" aria-live="polite"><h2></h2><p></p></div>
+<div class="rotateTray"><button id="before" aria-label="الحلوى السابقة">›</button><strong></strong><button id="after" aria-label="الحلوى التالية">‹</button></div>
+<button id="addTreat" class="cta">أضف العلبة إلى هديّتك</button>
+<a class="turnBook" href="#album">تصفّح دفتر الحلويّات</a>
+</div>
+</div><div id="tasting"></div>
+</section>
+<div class="belt" aria-hidden="true"><div></div></div>
+<section id="album">
+<div class="title"><h2>دفتر الحلويّات</h2><p>قلّب الصفحات واختَر من وصفات البيت.</p></div>
+<div id="book" aria-label="ألبوم الحلويات"><div class="spread"></div><div id="cover" aria-hidden="true"><img src="hallab1.webp" alt=""><strong>دفتر الحلويّات</strong></div></div>
+<div class="tools"><button id="prev">السابق</button><div id="chapters"></div><button id="next">التالي</button></div>
+</section>
+<section id="gift">
+<div class="giftHeading"><h2>علب للّمة</h2><p>اختر علب الهدايا واحسب ثمنها بالدولار حسب المتجر الدولي، قبل الشحن والرسوم.</p></div>
+<div class="counter">
+<div class="collection">
+<div class="tabs"><button aria-pressed="true">بقلاوة</button><button>معمول</button><button>منوّعات</button><button>الصينيّة</button></div>
+<div id="products"></div>
+</div>
+<aside>
+<div class="parcel">
+<div class="silk"></div>
+<div class="box"><div class="base"><div id="packed"></div></div>
+<div class="lid"><img src="hallab1.webp" alt=""></div></div>
+<div class="parcelText">هديّة من طرابلس</div>
+</div>
+<div class="ribbon"></div>
+<div id="summary"></div>
+<div class="sum"><span>المجموع</span><output id="total" dir="ltr" aria-live="polite">$0.00</output></div>
+<button id="wrap" disabled>غلّف الهدية واكتب إهداء</button><div class="links"><button id="copy">انسخ اختياراتي</button><a href="https://intl.hallab.com.lb/shop/category/gift-ideas-34">المتجر الدولي</a></div>
+<div id="status" role="status"></div>
+</aside></div>
+</section>
+<dialog id="giftCard">
+<form method="dialog"><button aria-label="إغلاق">×</button></form>
+<div class="letter"><img src="hallab1.webp" alt="الحلاب">
+<h2>بكلّ محبّة</h2><div id="notePreview"></div>
+<div class="miniature"></div></div>
+<div class="writing"><label for="message">بطاقة الإهداء</label>
+<textarea id="message" rows="3" maxlength="110" placeholder="شو بتحبّ تكتب؟"></textarea><div id="phrases"><button>مباركة</button><button>اشتياق</button><button>شكر</button></div>
+<button id="seal">اختم البطاقة</button><button id="share">انسخ الإهداء</button><div id="confirmation" role="status"></div></div>
+</dialog>
+<section id="story">
+<div class="window"><img src="hallabbg2.webp" alt="معمول بالسكّر الناعم" loading="lazy"><img src="hallabbg1.webp" alt="معمول ذهبيّ" loading="lazy">
+<span>ذهبيّ</span><span>بسكّر ناعم</span><div class="handle">↔</div><input type="range" min="0" max="100" value="52" dir="ltr" aria-label="قارن بين المعمول الذهبيّ والمعمول بالسكّر الناعم"></div>
+<div><h2>بيت الحلّاب</h2><p>في طرابلس، بدأ محمود الحلّاب صنع الحلويات سنة ١٨٨١. حمل الحاج عبد الرحمن تقاليد الضيافة الطرابلسية، وفي ١٩٨١ تسلّم سامر وإخوته إدارة البيت كجيل رابع.</p>
+<a class="cta" href="https://intl.hallab.com.lb/about">حكاية العائلة</a></div>
+</section>
+<footer><a href="#top"><img class="mark" src="hallab1.webp" alt="عبد الرحمن الحلاب 1881"></a><a href="https://intl.hallab.com.lb/our-branches">الفروع</a><a href="https://intl.hallab.com.lb/contactus">تواصل مع الحلّاب</a><span>تصوّر تصميمي مستقل، لا يستقبل طلبات.</span></footer>
+</main></body></html>
