@@ -1,0 +1,8 @@
+{
+  "name": "عبد الرحمن الحلاب ١٨٨١ | من طرابلس",
+  "description": "قلّب ألبوم حلويات الحلاب اللبنانية، وشكّل هديّتك من علب البقلاوة والمعمول والبيتي فور.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
